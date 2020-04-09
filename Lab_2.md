@@ -11,9 +11,10 @@ pobieramy wszystko tak: rosdep install --from-paths src --ignore-src -r -y
 ~dh_table_path(string) - ścieżka do tabeli DH
 
 ## Tematy subskrybowane:
-brak
+/joint_states (sensor_msgs/JointState) - topic używany do wizualizacji i potencjalnie sterowania poszczególnymi złączami
 
 ## Tematy publikowane:
-brak
+/joint_states (sensor_msgs/JointState) - topic używany do wizualizacji i potencjalnie sterowania poszczególnymi złączami
+
 ## Diagram 
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/src/lab_2/frames.svg)
