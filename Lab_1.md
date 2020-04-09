@@ -1,4 +1,3 @@
-Welcome to the kalinski_karpowicz wiki!
 # kalinski_karpowicz
 
 ## Lab1
