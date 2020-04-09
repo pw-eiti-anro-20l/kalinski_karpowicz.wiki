@@ -26,3 +26,4 @@ brak
 podany w parametrze ~cmd_topic
 
 ## Diagram
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/src/lab_1/zolw.svg)
