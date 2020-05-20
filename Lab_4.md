@@ -42,17 +42,7 @@ Strukturę projektu wygenerowano przy pomocy rqt_graph.
 ## Zadanie 2
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/rosgraph2.png) 
 
-# Działanie progamu
-## Zadanie 1
-Przykładowe działanie pokazane jest na rysunkach poniżej:
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/1.png) \
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/2.png) \
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/3.png) 
 
-## Zadanie 2
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/a.png) \
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/b.png) \
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/c.png) 
 
 # Testy
 Program przetestowano przy pomocy polecenia rqt_plot. Otrzymane efekty dla interpolacji liniowej przemieszczania się układu są przedstawione na rys. poniżej:
