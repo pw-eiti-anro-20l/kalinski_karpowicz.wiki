@@ -44,7 +44,7 @@ Strukturę projektu wygenerowano przy pomocy rqt_graph.
 
 # Działanie progamu
 ## Zadanie 1
-Przykładowe działanie pokazane jest na rysunkach poniżej
+Przykładowe działanie pokazane jest na rysunkach poniżej:
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/1.png) \
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/2.png) \
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/3.png) 
@@ -55,8 +55,7 @@ Przykładowe działanie pokazane jest na rysunkach poniżej
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/c.png) 
 
 # Testy
-Program przetestowano przy pomocy polecenia rqt_plot. Otrzymane efekty dla interpolacji liniowej przemieszczania się układu są przedstawione na rys. poniżej.
-
+Program przetestowano przy pomocy polecenia rqt_plot. Otrzymane efekty dla interpolacji liniowej przemieszczania się układu są przedstawione na rys. poniżej:
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/pop1.png) 
 
 Widać, że wartości zmieniają się liniowo co jest zgodne z oczekiwaniami. \
