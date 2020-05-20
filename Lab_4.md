@@ -37,7 +37,7 @@ W celu uruchomienia 2 zadania:
 Strukturę projektu wygenerowano przy pomocy rqt_graph. 
 
 ## Zadanie 1
-![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph.png) 
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/rosgraph.png) 
 
 ## Zadanie 2
 ![](https://github.com/pw-eiti-anro-20l/kruk_wojcik/blob/master/lab4/images/rosgraph2.png) 
