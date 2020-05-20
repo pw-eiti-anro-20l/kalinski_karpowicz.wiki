@@ -3,17 +3,17 @@ Laboratorium polegało na stworzeniu dwóch węzłów. Pierwszy miał za zadani�
 # Uruchomienie projektu
 W celu uruchomienia projektu należy wykonać poniższe komendy:
 * source devel/setup.bash (będąc jednocześnie w katalogu głównym projektu)*
-* W katalogu lab4/scripts wykonać: chmod +x jint.py oint.py start_oint.py
-* W katalogu głównym wykonać: roslaunch lab4 main.launch
+* W katalogu lab_4/scripts wykonać: chmod +x jint.py oint.py start_oint.py
+* W katalogu głównym wykonać: roslaunch lab_4 main.launch
 * Otworzyć nowy terminal (może być nowa zakładka) wykonać ponownie polecenie nr 1.
 
 Następnie, w celu uruchomienia 1 zadania:
-* rosrun lab4 jint.py
+* rosrun lab_4 jint.py
 * Otworzyć nowy terminal a w nim wykonać polecenie nr. 1
 * rosservice call /jint_control_srv "{base_link_link1: 0.0, link1_link2: 0.0, link2_link3: 0.0, time: 0.0, type: ''}" **
 
 W celu uruchomienia 2 zadania:
-* rosrun lab4 oint.py
+* rosrun lab_4 oint.py
 * Otworzyć nowy terminal a w nim wykonać polecenie nr. 1
 * rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, qx: 0.0, qy: 0.0, qz: 0.0, qw: 0.0, time: 0.0, type: ''}" **
 
