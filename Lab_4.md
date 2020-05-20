@@ -14,7 +14,7 @@ Następnie, w celu uruchomienia 1 zadania:
 
 W celu uruchomienia 2 zadania:
 * rosrun lab_4 oint.py
-* Otworzyć nowy terminal a w nim wykonać polecenie nr. 1
+* Otworzyć nowy terminal a w nim wykonac polecenie nr. 1
 * rosservice call /oint_control_srv "{x: 0.0, y: 0.0, z: 0.0, qx: 0.0, qy: 0.0, qz: 0.0, qw: 0.0, time: 0.0, type: ''}" **
 
 *Komenda zależna jest od używanej powłoki np. dla zsh należy użyć source devel/setup.zsh \
