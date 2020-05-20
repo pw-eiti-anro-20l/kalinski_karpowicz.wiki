@@ -74,4 +74,4 @@ Poniżej przedstawiony jest wykres dla zmian orientacji układu przy użyciu int
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/pp2.png)
 
 Wnioski w przypadku zmian orientacji są takie same jak wnioski przypadku zmian położenia. \
-W powyższych wykresach należy zwrócić uwagę, że niezależnie czy korzystamy z interpolacji liniowej czy interpolacji splajnami, efekt końcowy jest taki sam, tj. końcowe położenie/orientacja układu jest takie samo. Dowodzi to poprawności implementacji obu metod interpolacji.
+W powyższych wykresach należy zwrócić uwagę, że niezależnie czy korzystamy z interpolacji liniowej czy interpolacji splajnami, efekt końcowy jest taki sam, czyli końcowe położenie/orientacja układu jest takie samo. Dowodzi to poprawności implementacji obu metod interpolacji.
