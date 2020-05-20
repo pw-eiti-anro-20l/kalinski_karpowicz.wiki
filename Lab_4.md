@@ -37,38 +37,38 @@ W celu uruchomienia 2 zadania:
 Strukturę projektu wygenerowano przy pomocy rqt_graph. 
 
 ## Zadanie 1
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/rosgraph.png) 
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/rosgraph.png) 
 
 ## Zadanie 2
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/rosgraph2.png) 
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/rosgraph2.png) 
 
 # Działanie progamu
 ## Zadanie 1
 Przykładowe działanie pokazane jest na rysunkach poniżej
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/1.png) \
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/2.png) \
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/3.png) 
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/1.png) \
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/2.png) \
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/3.png) 
 
 ## Zadanie 2
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/a.png) \
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/b.png) \
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/c.png) 
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/a.png) \
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/b.png) \
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/c.png) 
 
 # Testy
 Program przetestowano przy pomocy polecenia rqt_plot. Otrzymane efekty dla interpolacji liniowej przemieszczania się układu są przedstawione na rys. poniżej.
 
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/pop1.png) 
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/pop1.png) 
 
 Widać, że wartości zmieniają się liniowo co jest zgodne z oczekiwaniami. \
 Na poniższym wykresie pokazane są efekty interpolacji splajnami dla takiej samej zmiany pozycji jak w poprzednim przykładzie. 
 
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/pop2.png)
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/pop2.png)
 
 Jeśli porówanymy oba wykresy, można zauważyć różnice. Wynikają one z różnych rodzaji wykorzystywanych interpolacji. W pierwszym przypadku wartosć zmienia się liniowo. Natomiast w drugim przypadku zmiana jest nielinowa, wynika to z cech interpolacji splajnami. Nieliniowść najbardziej widać na początku i na końcu ruchu układu gdzie można zaobserwować "przyśpieszenie" i "hamowanie" układu.  
 
 Poniżej przedstawiony jest wykres dla zmian orientacji układu przy użyciu interpolacji liniowej.
 
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/pp1.png) 
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/images/pp1.png) 
 
 Poniżej przedstawiony jest wykres dla zmian orientacji układu przy użyciu interpolacji splajnami.
 
