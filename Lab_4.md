@@ -43,25 +43,3 @@ Strukturę projektu wygenerowano przy pomocy rqt_graph.
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/rosgraph2.png) 
 
 
-
-# Testy
-Program przetestowano przy pomocy polecenia rqt_plot. Otrzymane efekty dla interpolacji liniowej przemieszczania się układu są przedstawione na rys. poniżej:
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/pop1.png) 
-
-Widać, że wartości zmieniają się liniowo co jest zgodne z oczekiwaniami. \
-Na poniższym wykresie pokazane są efekty interpolacji splajnami dla takiej samej zmiany pozycji jak w poprzednim przykładzie. 
-
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/pop2.png)
-
-Jeśli porówanymy oba wykresy, można zauważyć różnice. Wynikają one z różnych rodzaji wykorzystywanych interpolacji. W pierwszym przypadku wartosć zmienia się liniowo. Natomiast w drugim przypadku zmiana jest nielinowa, wynika to z cech interpolacji splajnami. Nieliniowść najbardziej widać na początku i na końcu ruchu układu gdzie można zaobserwować "przyśpieszenie" i "hamowanie" układu.  
-
-Poniżej przedstawiony jest wykres dla zmian orientacji układu przy użyciu interpolacji liniowej.
-
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/pp1.png) 
-
-Poniżej przedstawiony jest wykres dla zmian orientacji układu przy użyciu interpolacji splajnami.
-
-![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab4/images/pp2.png)
-
-Wnioski w przypadku zmian orientacji są takie same jak wnioski przypadku zmian położenia. \
-W powyższych wykresach należy zwrócić uwagę, że niezależnie czy korzystamy z interpolacji liniowej czy interpolacji splajnami, efekt końcowy jest taki sam, czyli końcowe położenie/orientacja układu jest takie samo. Dowodzi to poprawności implementacji obu metod interpolacji.
