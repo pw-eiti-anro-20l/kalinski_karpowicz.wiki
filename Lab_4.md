@@ -14,7 +14,8 @@ rosrun lab_4 jint.py
 
 ***
 ## Struktura systemu:
-
+Jest to struktura wspóla dla obu części.
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_4/data/rosgraph.svg)
 
 ***
 
