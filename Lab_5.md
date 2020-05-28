@@ -3,8 +3,9 @@ Połączenie niemal całej dotychczasowej pracy w jeden projekt plus implementac
 
 ***
 # Sposób uruchomienia vizualizacji:
-`roslaunch lab_5 setup.launch`  -> uruchomienie całego systemu
-Po wykonaniu tej komendy pojawią się 3 okna: Rviz, joint_state_publisher gui i rqt_service_caller. Za pomocą tego ostatniego można wywoływać różne serwisy, m.in: VisualizationControl, czy OintControl. Układ testowy pokazany jest na zrzucie ekranu poniżej:
+`roslaunch lab_5 setup.launch`  -> uruchomienie środowiska wizualizacji i spawn robota
+`roslaunch lab_5 nodes.launch`  -> uruchomienie programów
+Po wykonaniu tych komend pojawią się 3 okna: Rviz, joint_state_publisher gui i rqt_service_caller. Za pomocą tego ostatniego można wywoływać różne serwisy, m.in: VisualizationControl, czy OintControl. Układ testowy pokazany jest na zrzucie ekranu poniżej:
 
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_5/data/setup.png)
 
@@ -29,4 +30,11 @@ Ograniczenia na ruch stawów zdefiniowane są w pliku _lab_3/config/joint_constr
 ![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_5/data/system_graph.svg)
 
 ***
+# Testy:
+Wykresy powstały przy rysowaniu figury 'rectangle':
 
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_5/data/pos_x.png)
+
+![](https://github.com/pw-eiti-anro-20l/kalinski_karpowicz/blob/master/lab_5/data/pos_z.png)
+
+Pokazałem tylko wykresy dla zmiennych x i z, dlatego że w czasie tego manewru zmienna y jest stała. Widać natomiast, że pozycja końcówki brana z węzła _non_kdl_dkin_ i z _oint_ jest identyczna. Świadczy to o poprawności działania całego systemu.
