@@ -13,4 +13,6 @@ rosrun lab_5 ocmd.py  -> uruchomienia programu do rysowania końcówką roboczą
 * scripts/oint.py  -> program identyczny jak oint.py z lab_4, tylko ulepszony o branie pod uwagę faktycznego położenia początkowego. Dzięki temu możemy pomiądzy zapytaniami serivce call zmieniać położenie ręczne i będzie to uwzględnione w interpolacji. Niestety znacząco spowalnia to pracę, szczególnie przy dużych częstotliwościach zapytań.
 * scripts/ocmd.py  -> program do rysowania niektórych kształtów w przestrzeni. Dostępne kształty to: 'rectangle', '3d_rectangle', 'ellipse', '3d_ellipse'. Wizualizację uruchamia się robiąc zapytanie do serwera (service call) `VisualizationControl` podając dodatkowo liczbę cykli, które ma być zrealizowane.
 * srv/VisualizationControl.srv  -> plik opisujący strukturę wiadomości serwisu VisualizationControl
-* 
+
+***
+# Struktura systemu:
